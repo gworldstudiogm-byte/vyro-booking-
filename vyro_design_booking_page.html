@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>Book a Design | VYRO</title>
+<style>
+:root{--ink:#101010;--muted:#686868;--line:#e7e7e7;--silver:#f3f3f3;--white:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:#f7f7f7;color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:28px 16px 48px}
+header{text-align:center;padding:24px 10px 30px}
+.logo{font-size:clamp(48px,12vw,76px);font-weight:900;letter-spacing:-5px;line-height:1;background:linear-gradient(110deg,#050505 15%,#777 48%,#111 70%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tag{font-size:11px;letter-spacing:3px;font-weight:700;margin-top:12px}
+.rule{height:1px;width:180px;background:linear-gradient(90deg,transparent,#888,transparent);margin:17px auto}
+h1{font-size:clamp(27px,6vw,38px);letter-spacing:-1.2px;margin:0 0 10px}
+.intro{color:var(--muted);font-size:15px;line-height:1.6;max-width:520px;margin:0 auto}
+form{background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(20px,5vw,34px);box-shadow:0 12px 40px rgba(0,0,0,.045)}
+.section{font-size:12px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;margin:26px 0 14px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.section:first-child{margin-top:0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.field{display:flex;flex-direction:column;gap:7px;min-width:0}
+.full{grid-column:1/-1}
+label{font-size:13px;font-weight:700}
+input,select,textarea{width:100%;border:1px solid #dedede;border-radius:11px;padding:13px 14px;font:inherit;font-size:14px;background:#fff;color:#111;outline:none}
+input:focus,select:focus,textarea:focus{border-color:#777;box-shadow:0 0 0 3px #0000000c}
+textarea{min-height:116px;resize:vertical;line-height:1.5}
+small,.hint{font-size:12px;color:var(--muted);line-height:1.5}
+button{width:100%;border:0;border-radius:999px;background:#111;color:#fff;padding:16px 20px;font-size:15px;font-weight:800;cursor:pointer;margin-top:24px}
+button:hover{background:#333}
+.note{text-align:center;color:var(--muted);font-size:12px;line-height:1.6;margin:13px 4px 0}
+footer{text-align:center;padding:25px 10px;color:#777;font-size:12px}
+footer strong{color:#111;letter-spacing:1px}
+@media(max-width:560px){.grid{grid-template-columns:1fr}.full{grid-column:auto}form{border-radius:17px}.wrap{padding:15px 12px 35px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="logo">VYRO</div>
+  <div class="tag">DESIGN. CREATE. INSPIRE.</div>
+  <div class="rule"></div>
+  <h1>Let's create something great.</h1>
+  <p class="intro">Tell us what you have in mind. Complete the form below and send your design request directly to VYRO on WhatsApp.</p>
+</header>
+
+<form id="bookingForm">
+  <div class="section">Your details</div>
+  <div class="grid">
+    <div class="field">
+      <label for="name">Full name *</label>
+      <input id="name" name="Full name" autocomplete="name" placeholder="Your name" required>
+    </div>
+    <div class="field">
+      <label for="phone">Your WhatsApp number *</label>
+      <input id="phone" name="Customer WhatsApp" type="tel" autocomplete="tel" placeholder="+220 ..." required>
+    </div>
+    <div class="field full">
+      <label for="business">Business or brand name</label>
+      <input id="business" name="Business or brand" placeholder="Enter your business name (if any)">
+    </div>
+  </div>
+
+  <div class="section">Your design request</div>
+  <div class="grid">
+    <div class="field full">
+      <label for="service">What do you need designed? *</label>
+      <select id="service" name="Design service" required>
+        <option value="">Select a design service</option>
+        <option>Logo design</option>
+        <option>Brand identity / brand kit</option>
+        <option>Flyer or poster</option>
+        <option>Social media post or graphics</option>
+        <option>Business card or stationery</option>
+        <option>Brochure, catalogue or company profile</option>
+        <option>Menu or invitation card</option>
+        <option>Packaging or product label</option>
+        <option>Banner or billboard</option>
+        <option>YouTube thumbnail</option>
+        <option>Presentation or pitch deck</option>
+        <option>Website or app visual design</option>
+        <option>Other design request</option>
+      </select>
+    </div>
+    <div class="field full">
+      <label for="details">Describe what you want *</label>
+      <textarea id="details" name="Project description" placeholder="Tell us what the design is for, what text should appear, and any important details..." required></textarea>
+    </div>
+    <div class="field">
+      <label for="colors">Preferred colours</label>
+      <input id="colors" name="Preferred colours" placeholder="e.g. black, white and gold">
+    </div>
+    <div class="field">
+      <label for="style">Preferred style</label>
+      <select id="style" name="Preferred style">
+        <option value="">Choose if you have a preference</option>
+        <option>Minimal and clean</option>
+        <option>Modern and professional</option>
+        <option>Luxury and premium</option>
+        <option>Bold and eye-catching</option>
+        <option>Creative — VYRO can decide</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="deadline">When do you need it?</label>
+      <input id="deadline" name="Deadline" type="date">
+    </div>
+    <div class="field">
+      <label for="budget">Your budget (GMD)</label>
+      <select id="budget" name="Budget">
+        <option value="">Select a budget range</option>
+        <option>Under D500</option>
+        <option>D500 – D1,000</option>
+        <option>D1,000 – D2,500</option>
+        <option>D2,500 – D5,000</option>
+        <option>D5,000+</option>
+        <option>I'd like a quotation first</option>
+      </select>
+    </div>
+    <div class="field full">
+      <label for="reference">Reference link (optional)</label>
+      <input id="reference" name="Reference link" type="url" placeholder="Paste a link to an example or inspiration">
+      <small>You can also send reference pictures or files in WhatsApp after the message opens.</small>
+    </div>
+  </div>
+
+  <button type="submit">Send booking request on WhatsApp&nbsp; →</button>
+  <p class="note">Your request will open in WhatsApp for you to review and send. Your booking is not confirmed until VYRO replies.</p>
+</form>
+
+<footer><strong>VYRO</strong><br>DESIGN. CREATE. INSPIRE.</footer>
+</div>
+<script>
+document.getElementById('bookingForm').addEventListener('submit', function(event){
+  event.preventDefault();
+  const form = event.currentTarget;
+  if (!form.reportValidity()) return;
+  const data = new FormData(form);
+  const fields = [
+    ['Full name','Full name'],
+    ['Customer WhatsApp','WhatsApp number'],
+    ['Business or brand','Business / brand'],
+    ['Design service','Design service'],
+    ['Project description','Project description'],
+    ['Preferred colours','Preferred colours'],
+    ['Preferred style','Preferred style'],
+    ['Deadline','Deadline'],
+    ['Budget','Budget'],
+    ['Reference link','Reference link']
+  ];
+  let message = 'Hello VYRO! I would like to book a design service.\\n\\n';
+  for (const [key,label] of fields) {
+    const value = (data.get(key) || '').toString().trim();
+    if (value) message += label + ': ' + value + '\\n';
+  }
+  message += '\\nPlease let me know the price and next steps. Thank you!';
+  const whatsappUrl = 'https://wa.me/220835169263?text=' + encodeURIComponent(message);
+  window.location.href = whatsappUrl;
+});
+</script>
+</body>
+</html>
